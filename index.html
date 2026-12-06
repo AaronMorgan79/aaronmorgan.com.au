@@ -112,10 +112,11 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
 <style>
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,5vw,72px);align-items:start}
 .about p{margin:0 0 16px;font-size:clamp(17px,1.6vw,19px)}
+.me-photo{display:block;width:clamp(150px,18vw,220px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;margin-top:24px;box-shadow:0 0 0 6px var(--soft)}
 @media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band about" id="about"><div class="wrap">
-  <h2>About me</h2>
+  <div class="me-col"><h2>About me</h2><img class="me-photo" src="aaron.jpg" alt="Aaron Morgan" width="220" height="220"></div>
   <div class="read">
     <p>I'm a Perth-based solution architect. I started as a software developer at Thales, working on licensing and defence systems, and have spent the last 18 years with Akkodis, moving from developer to technical lead to solution architect on business-critical systems for WA Government.</p>
     <p>I'm pragmatic, easy to work with and happy to get stuck in. I care about sound architecture, but just as much about whether people understand it, support it and can deliver it.</p>
