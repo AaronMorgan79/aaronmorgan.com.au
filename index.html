@@ -23,13 +23,14 @@
    PICTURE: a spinnable record in the hero.
    COLOUR and TYPE: white, ink, ultramarine sleeve, hot pink label; Archivo wide + Inter.
    LAYOUT: one column, full-width colour bands, record breaking the hero edge. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#15131a,#ecebf2);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e4e5ec,#262a3d);--blue:light-dark(#1d2bd8,#8d97ff);--sleeve:#1d2bd8;--pink:#ff3d8b;--soft:light-dark(#f3f4fa,#14162a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#15131a,#ecebf2);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e4e5ec,#262a3d);--blue:light-dark(#1d2bd8,#8d97ff);--sleeve:#1d2bd8;--pink:#ff3d8b;--pink-deep:#d81766;--pink-ink:light-dark(#c4155f,#ff3d8b);--soft:light-dark(#f3f4fa,#14162a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:125%;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
 h2{font-size:clamp(30px,4vw,44px);margin-bottom:26px}h3{font-size:20px;font-weight:700;font-stretch:110%}
 a{color:var(--blue)}a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+.hero a:focus-visible,.contact a:focus-visible{outline-color:#fff}
 .band{padding:clamp(44px,6vw,92px) max(5vw,16px)}.wrap{max-width:1120px;margin:0 auto}.read{max-width:680px}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -57,7 +58,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
 .hero .lede{font-size:clamp(18px,2vw,21px);color:#dfe2ff;max-width:560px;margin:22px 0 28px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid currentColor}
-.hero .btn.main{background:var(--pink);border-color:var(--pink);color:#fff}.hero .btn.alt{color:#fff}
+.hero .btn.main{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff}.hero .btn.alt{color:#fff}
 .stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25);font-size:15px;color:#dfe2ff}
 .stats b{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:28px;color:#fff;line-height:1.1}
 .deck{position:relative;width:min(100%,460px);justify-self:end}
@@ -103,7 +104,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
   <div class="stats">
       <div><b>25+</b>years in technology</div>
       <div><b>18+</b>years at Akkodis</div>
-      <div><b>10+</b>projects as solution architect</div>
+      <div><b>10+</b>major projects as solution architect</div>
       <div><b>10,000+</b>vinyl records</div>
   </div>
 </div></header>
@@ -135,7 +136,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
 .built .bl{max-width:680px;color:var(--mute);margin:14px 0 22px}
 .bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 36px}
 .bgrid h4{font-family:Archivo,sans-serif;font-stretch:115%;font-weight:800;font-size:19px;margin:0 0 6px}
-.bgrid p{margin:0 0 8px;font-size:15.5px}.bgrid .tools{color:var(--pink);font-weight:600;font-size:14px}
+.bgrid p{margin:0 0 8px;font-size:15.5px}.bgrid .tools{color:var(--pink-ink);font-weight:600;font-size:14px}
 @media(max-width:760px){.ai .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band ai" id="ai"><div class="wrap">
@@ -153,7 +154,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
       <div><h4>Smoke Notes</h4><p>A private cook journal for low-and-slow barbecue, with Google sign-in, row-level security, automated browser tests and a release runbook. Vite, TypeScript and Supabase. Deployed on Vercel.</p><p class="tools">Built with OpenAI Codex</p></div>
       <div><h4>Two Pint Club</h4><p>A private, mobile-first beer tasting journal. Snap a can and an AI vision service suggests the beer from its label; reviewers score privately, then compare side by side and on leaderboards. Next.js, TypeScript and Supabase. Deployed on Vercel.</p><p class="tools">Built with OpenAI Codex and Claude</p></div>
       <div><h4>Rapid Evolution 2</h4><p>A native Mac and iPad rebuild of a DJ library and harmonic mix-planning app. It imports existing libraries, plans transitions by key and BPM, and keeps a record of set playlists. Written in Swift.</p><p class="tools">Built with OpenAI Codex</p></div>
-      <div><h4>WA Government Mobile App</h4><p>A like-for-like replacement for a broken WA Government Mobile App, rewriting the original Xamarin app natively in Swift for iPhone.</p><p class="tools">Built with OpenAI Codex</p></div>
+      <div><h4>WA Government Mobile App</h4><p>A like-for-like replacement for a legacy WA Government Mobile App, rewriting the original Xamarin app natively in Swift for iPhone.</p><p class="tools">Built with OpenAI Codex</p></div>
     </div>
   </div>
 </div></section>
@@ -163,7 +164,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
 .tl{list-style:none;margin:0;padding:0}
 .tl>li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:2px solid var(--ink)}
 .tl .yr{color:var(--mute);font-size:15px;white-space:nowrap;padding-top:3px}
-.side{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:15px;color:var(--pink);margin-bottom:2px}
+.side{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:15px;color:var(--pink-ink);margin-bottom:2px}
 .tl h3{font-size:22px}.tl h3 .fm{font-family:Inter,sans-serif;font-stretch:100%;font-weight:400;font-size:15px;color:var(--mute);margin-left:6px}.tl .org{color:var(--mute);margin:4px 0 8px}.tl p{margin:0}
 
 .sub{list-style:none;padding:0;margin:12px 0 0}.sub li{padding:10px 0;border-bottom:1px solid var(--line)}.sub li:last-child{border-bottom:0}.sub b{font-weight:600}
@@ -190,7 +191,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
           <p style="margin:6px 0 0">On the LEN/Shopfront Replacement project, I was lead architect for a new application that meets requirements for public access to Landgate products.</p></li>
         <li><b>Jan 2009 to Sep 2017:</b> Solution Architect, Western Australian Government account
           <p style="margin:6px 0 0">I delivered several high-profile business applications critical to the WA Government, across on-premises, cloud and hybrid environments, with internal and external vendor integration. I regularly backfilled the Chief Architect, set development standards and mentored project technical leads.</p>
-          <p style="margin:6px 0 0">I took over a delivery team in crisis and met a legislative deadline that had been judged unachievable. The project won a merit award at the 2013 WA Information Technology and Telecommunications Awards (WAiTTA).</p>
+          <p style="margin:6px 0 0">I took over a delivery team in crisis and met a legislative deadline that had been judged unachievable. The project won an industry merit award.</p>
           <p style="margin:6px 0 0">I delivered a CRM application that produces substantial ongoing annual savings for the client.</p>
           <p style="margin:6px 0 0">I championed and delivered the client's first supported use of cloud for a business-critical application, using Azure AD B2C for external sign-in.</p>
           <p style="margin:6px 0 0">I delivered a replacement business-critical application, with data migration, on time and on budget. The client's head of projects called it the smoothest IT delivery in its history.</p></li>
@@ -235,7 +236,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
       <li>ITIL 4 Foundation <span>2019</span></li>
       <li>TOGAF 9 Certified, The Open Group <span>2012</span></li>
     </ul></div>
-    <div><h3>AI</h3><ul>
+    <div><h3>AI courses</h3><ul>
       <li>Build and Deploy Anywhere with OpenAI GPT-5-Codex <span>2026</span></li>
       <li>OpenAI Agents and Workflows <span>2026</span></li>
       <li>OpenAI Applied AI Foundations <span>2026</span></li>
@@ -265,7 +266,7 @@ nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0
 </div></section>
 
 <style>
-.contact{background:var(--pink);color:#fff}
+.contact{background:var(--pink-deep);color:#fff}
 .contact h2{color:#fff}.contact p{max-width:560px;margin:0 0 24px}
 .contact .btn{border-color:#fff}.contact .btn.main{background:#fff;color:#c4155f}.contact .btn.alt{color:#fff}
 .contact .addr{margin-top:18px;font-size:15px}
@@ -318,6 +319,10 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute)}
   };
   requestAnimationFrame(tick);
 
+  // keep anchor targets clear of the sticky nav, whose height changes as its links wrap
+  const nav = document.querySelector('nav');
+  const pad = () => { document.documentElement.style.scrollPaddingTop = (nav.offsetHeight + 12) + 'px'; };
+  new ResizeObserver(pad).observe(nav); pad();
 }
 </script>
 </body>
